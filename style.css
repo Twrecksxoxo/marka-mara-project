@@ -1,0 +1,294 @@
+.card.h-100 {
+  border-radius: 18px;
+  border: 1px solid #ececec;
+  box-shadow: 0 6px 32px 0 rgba(44, 62, 80, 0.10), 0 1.5px 6px 0 rgba(44, 62, 80, 0.08);
+  transition: transform 0.25s cubic-bezier(0.4,0,0.2,1), box-shadow 0.25s cubic-bezier(0.4,0,0.2,1);
+  background: linear-gradient(135deg, #f3ecf1 80%, #f6cbfa 100%);
+  overflow: hidden;
+  position: relative;
+}
+
+.card.h-100:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 40px 0 rgba(193, 62, 138, 0.18), 0 2px 8px 0 rgba(44, 62, 80, 0.10);
+  border-color: #c13e8a;
+}
+
+/* .card.h-100::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 60px;
+  background: linear-gradient(120deg, rgba(255,255,255,0.65) 0%, rgba(255,255,255,0.15) 100%);
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  pointer-events: none;
+  z-index: 2;
+} */
+
+.card-img-top {
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  object-fit: cover;
+  width: 100%;
+  background: #ffffffffffff;
+  display: block;
+}
+
+.card-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #c13e8a;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 8px rgba(193,62,138,0.08);
+}
+
+.card-text {
+  color: #555;
+}
+
+.btn-primary {
+  background: #c13e8a;
+  border: none;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+.btn-primary:hover {
+  background: #a02c6e;
+}
+/* Cart page improvements */
+.cart-container {
+    background: rgba(30, 30, 30, 0.92);
+    border-radius: 18px;
+    padding: 2rem 2.5rem;
+    margin: 2rem auto 2rem auto;
+    max-width: 700px;
+    box-shadow: 0 12px 40px 0 rgba(0,0,0,0.7);
+    border: 1.5px solid #e75480;
+    color: #ffffff !important;
+}
+.cart-container * {
+    color: #fff !important;
+    text-shadow: none !important;
+}
+.cart-container input[type="number"] {
+    background: #fff;
+    color: #222 !important;
+    border-radius: 6px;
+    border: 1px solid #e75480;
+}
+.cart-container .btn-primary,
+.cart-container .btn-success,
+.cart-container .btn-danger {
+    background: #e75480;
+    border: none;
+}
+.cart-container .btn-primary:hover,
+.cart-container .btn-success:hover,
+.cart-container .btn-danger:hover {
+    background: #c13c67;
+}
+.cart-container input[type="number"] {
+    background: #fff;
+    color: #222;
+    border-radius: 6px;
+    border: 1px solid #e75480;
+}
+/* Glowing effect for category titles */
+.category-glow {
+    font-family: 'Dancing Script', cursive;
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #e75480;
+    text-shadow:
+        0 0 8px #e75480,
+        0 0 16px #e75480,
+        0 0 32px #e75480;
+    letter-spacing: 1px;
+    transition: color 0.3s, text-shadow 0.3s;
+    cursor: pointer;
+}
+
+.category-glow:hover {
+    color: #fff;
+    text-shadow:
+        0 0 12px #e75480,
+        0 0 24px #e75480,
+        0 0 48px #e75480,
+        0 0 64px #e75480;
+}
+html, body {
+    min-height: 100%;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(-45deg, #e75480, #ffb6d5, #ffe4ec, #ffb6d5, #e75480);
+    background-size: 400% 400%;
+    animation: gradientBG 20s ease-in-out infinite;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+*, *::before, *::after, body, h1, h2, h3, h4, h5, h6, p, a, .nav-link, .navbar-brand, .btn, .card-title, .card-text, label, .form-label, .list-group-item, .table, .alert, .footer, th, td {
+    color: #FFD700 !important;
+    text-shadow: 1px 1px 2px #000 !important;
+}
+
+.navbar {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    z-index: 2000 !important;
+}
+
+body {
+    padding-top: 70px; /* Adjust if navbar height changes */
+}
+
+
+.navbar, .navbar-light {
+    background: transparent !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: none;
+    border-bottom: 1px solid rgba(255,255,255,0.18);
+}
+
+.navbar .container-fluid {
+    justify-content: center !important;
+    position: relative;
+}
+
+.navbar-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0.2rem;
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    letter-spacing: 0.12em;
+    color: #FFD700 !important;
+    text-shadow: 0 2px 12px #000, 0 0 2px #fff;
+    z-index: 10;
+    pointer-events: auto;
+    font-weight: bold;
+}
+
+.navbar-nav {
+    gap: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.nav-link {
+    padding: 0.5rem 1.2rem;
+    border-radius: 2rem;
+    background: transparent !important;
+    transition: box-shadow 0.3s, background 0.3s, color 0.3s;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin: 0 0.2rem;
+    box-shadow: none;
+}
+
+.nav-link:hover, .nav-link:focus {
+    background: rgba(255,255,255,0.25);
+    color: #FFD700 !important;
+    text-shadow: 0 0 8px #FFD700, 0 0 2px #fff;
+    box-shadow: none;
+}
+
+.navbar-light, .navbar-nav .nav-link.active, .navbar-brand {
+    color: #e75480 !important;
+}
+
+.btn-primary, .btn-success, .btn-danger, .btn {
+    background-color: #e75480 !important;
+    border-color: #e75480 !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover, .btn-success:hover, .btn-danger:hover, .btn:hover {
+    background-color: #ffb6d5 !important;
+    border-color: #ffb6d5 !important;
+    color: #e75480 !important;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 18px;
+    box-shadow: 0 2px 8px rgba(231, 84, 128, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.card-title, h2, h5, .navbar-brand {
+    color: #e75480 !important;
+    font-family: 'Dancing Script', cursive, sans-serif;
+}
+
+.table {
+    background-color: #fff0f6;
+}
+
+.list-group-item.active, .list-group-item.active a {
+    background-color: #e75480 !important;
+    border-color: #e75480 !important;
+    color: #fff !important;
+}
+
+a, .nav-link {
+    color: #e75480 !important;
+}
+
+a:hover, .nav-link:hover {
+    color: #ff69b4 !important;
+}
+
+.alert-danger {
+    background-color: #ffe4ec;
+    color: #e75480;
+    border-color: #e75480;
+}
+
+.background-carousel {
+    position: fixed;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.bg-slide {
+    position: absolute;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    will-change: opacity;
+}
+
+.bg-slide.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+.background-carousel, .bg-slide {
+    z-index: 0 !important;
+}
+
+.container, .row, .col-md-3, .col-md-9, .card, .navbar, .footer {
+    position: relative;
+    z-index: 2;
+} 
